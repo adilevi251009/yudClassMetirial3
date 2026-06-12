@@ -1,0 +1,14 @@
+C:\Users\User\Documents\Visual Studio 2022\ConsoleApp49\ConsoleApp49\bin\Debug\net8.0\ConsoleApp49.exe
+C:\Users\User\Documents\Visual Studio 2022\ConsoleApp49\ConsoleApp49\bin\Debug\net8.0\ConsoleApp49.deps.json
+C:\Users\User\Documents\Visual Studio 2022\ConsoleApp49\ConsoleApp49\bin\Debug\net8.0\ConsoleApp49.runtimeconfig.json
+C:\Users\User\Documents\Visual Studio 2022\ConsoleApp49\ConsoleApp49\bin\Debug\net8.0\ConsoleApp49.dll
+C:\Users\User\Documents\Visual Studio 2022\ConsoleApp49\ConsoleApp49\bin\Debug\net8.0\ConsoleApp49.pdb
+C:\Users\User\Documents\Visual Studio 2022\ConsoleApp49\ConsoleApp49\obj\Debug\net8.0\ConsoleApp49.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\Visual Studio 2022\ConsoleApp49\ConsoleApp49\obj\Debug\net8.0\ConsoleApp49.AssemblyInfoInputs.cache
+C:\Users\User\Documents\Visual Studio 2022\ConsoleApp49\ConsoleApp49\obj\Debug\net8.0\ConsoleApp49.AssemblyInfo.cs
+C:\Users\User\Documents\Visual Studio 2022\ConsoleApp49\ConsoleApp49\obj\Debug\net8.0\ConsoleApp49.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\Visual Studio 2022\ConsoleApp49\ConsoleApp49\obj\Debug\net8.0\ConsoleApp49.dll
+C:\Users\User\Documents\Visual Studio 2022\ConsoleApp49\ConsoleApp49\obj\Debug\net8.0\refint\ConsoleApp49.dll
+C:\Users\User\Documents\Visual Studio 2022\ConsoleApp49\ConsoleApp49\obj\Debug\net8.0\ConsoleApp49.pdb
+C:\Users\User\Documents\Visual Studio 2022\ConsoleApp49\ConsoleApp49\obj\Debug\net8.0\ConsoleApp49.genruntimeconfig.cache
+C:\Users\User\Documents\Visual Studio 2022\ConsoleApp49\ConsoleApp49\obj\Debug\net8.0\ref\ConsoleApp49.dll
